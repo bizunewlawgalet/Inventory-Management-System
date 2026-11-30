@@ -1,0 +1,20 @@
+[
+  {
+    "Category": "Books",
+    "Supplier": "lidiya",
+    "name": "richhard poor dad",
+    "price": "40",
+    "qty": 1,
+    "status": "Active",
+    "pid": 1
+  },
+  {
+    "Category": "food",
+    "Supplier": "lidiya",
+    "name": "pizza",
+    "price": "60",
+    "qty": 498,
+    "status": "Active",
+    "pid": 2
+  }
+]

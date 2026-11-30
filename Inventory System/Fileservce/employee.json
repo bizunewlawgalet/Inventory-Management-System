@@ -1,0 +1,41 @@
+[
+  {
+    "eid": "Db123456",
+    "name": "Bekele Shimelis",
+    "email": "bekele@gmail.com",
+    "gender": "male",
+    "contact": "0906765071",
+    "dob": "16-10-2007",
+    "doj": "765758758765",
+    "pass": "12345678",
+    "utype": "Employee",
+    "address": "Addis Ababa\n",
+    "salary": "23452"
+  },
+  {
+    "eid": "dbu1700503",
+    "name": "estifanos",
+    "email": "estifanos@gamil.com",
+    "gender": "Male",
+    "contact": "0909846263",
+    "dob": "09/04/2016",
+    "doj": "15/09/2024",
+    "pass": "12345",
+    "utype": "Employee",
+    "address": "DB\n",
+    "salary": "20"
+  },
+  {
+    "eid": "dbu1700698",
+    "name": "gech",
+    "email": "gech@gamil.com",
+    "gender": "Male",
+    "contact": "0978654322",
+    "dob": "09/07/2003",
+    "doj": "09/07//97",
+    "pass": "1111",
+    "utype": "Employee",
+    "address": "aa\n",
+    "salary": "500"
+  }
+]

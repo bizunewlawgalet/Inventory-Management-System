@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Books",
+    "cid": 1
+  },
+  {
+    "name": "automoblies",
+    "cid": 2
+  },
+  {
+    "name": "food",
+    "cid": 3
+  }
+]

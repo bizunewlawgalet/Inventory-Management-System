@@ -1,0 +1,19 @@
+
+	Inventory Management System
+	Customer Invoice
+Invoice No: 20260103133001
+Customer Name: pizza
+Contact No : 0906765071
+Date: 03-01-2026    Time: 01:30:01
+==============================================
+Product		Qty	Price
+==============================================
+
+ richhard poor dad			4	Rs.160.0
+==============================================
+ Bill Amount				Rs.160.0
+ Discount				Rs.8.0
+ Net Pay				Rs.152.0
+==============================================
+
+
